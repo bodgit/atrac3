@@ -1,3 +1,9 @@
+[![GitHub release](https://img.shields.io/github/v/release/bodgit/atrac3)](https://github.com/bodgit/atrac3/releases)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/bodgit/atrac3/build.yml?branch=main)](https://github.com/bodgit/atrac3/actions?query=workflow%3ABuild)
+[![Coverage Status](https://coveralls.io/repos/github/bodgit/atrac3/badge.svg?branch=main)](https://coveralls.io/github/bodgit/atrac3?branch=main)
+[![GoDoc](https://godoc.org/github.com/bodgit/atrac3?status.svg)](https://godoc.org/github.com/bodgit/atrac3)
+![GitHub go.mod Go version](https://img.shields.io/github/go-mod/go-version/bodgit/atrac3)
+
 # atrac3
 
 A Golang encoder for ATRAC3, the audio format of MiniDisc LP and of the music
